@@ -5,8 +5,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 # SECURITY
 SECRET_KEY = "django-insecure-wv^x%dz@-_pi5m4vx^x68qn4@oa$74k#6owi8xh-q)kx)8g-t8"
-DEBUG = True
-ALLOWED_HOSTS = ["magsocialmediaapi.onrender.com", "127.0.0.1"]
+DEBUG = False
+ALLOWED_HOSTS = ['magsocialmediaapi.onrender.com', '127.0.0.1', 'social-media-api-lilu.onrender.com']
+
 
 # Installed apps
 INSTALLED_APPS = [
@@ -107,3 +108,4 @@ SECURE_SSL_REDIRECT = False  # critical: do not redirect to HTTPS for local test
 
 
 STATIC_ROOT = BASE_DIR / "staticfiles"
+
